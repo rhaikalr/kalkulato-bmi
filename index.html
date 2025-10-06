@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kalkulator BMI Animasi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <!-- Tombol Mode -->
+    <div class="theme-toggle">
+      <input type="checkbox" id="switch" />
+      <label for="switch" class="toggle-label">
+        <span class="sun">☀️</span>
+        <span class="moon">🌙</span>
+      </label>
+    </div>
+
+    <!-- Kartu Utama -->
+    <div class="card fade-in">
+      <h1>Kalkulator BMI</h1>
+      <p>Hitung Indeks Massa Tubuh Anda dan lihat kategori kesehatannya.</p>
+
+      <div class="input-group">
+        <label for="weight">Berat Badan (kg)</label>
+        <input type="number" id="weight" placeholder="contoh: 65">
+
+        <label for="height">Tinggi Badan (cm)</label>
+        <input type="number" id="height" placeholder="contoh: 170">
+
+        <button onclick="calculateBMI()" class="btn">Hitung BMI</button>
+      </div>
+
+      <div id="result" class="result hidden"></div>
+    </div>
+
+    <footer>
+      <p>© 2025 DigitalSmart | Raia Haikal Rabbani</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
